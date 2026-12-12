@@ -1,0 +1,10 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Zipped copies of the site
+*.zip

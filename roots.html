@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="images/a_logo.svg">
+<title>Roots | Aleah Braet-Wozak</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Sofia+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Aleah Braet-Wozak, home"><img src="images/aleah_logo.svg" alt="Aleah"></a>
+    <nav aria-label="Main"><a href="ux.html" aria-current="page">ux design</a><a href="visual.html">visual design</a><a href="about.html">about me</a><a href="connect.html">let’s connect!</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="cs-progress" aria-hidden="true"><span></span></div>
+  <article class="cs">
+    <div class="cs-hero wrap">
+      <a class="cs-back" href="ux.html">← all ux projects</a>
+      <div class="cs-hero-top">
+        <div>
+          <h1>Roots</h1>
+          <p class="cs-hook">the recipe app where lean UX and 87.5% of survey responses taught us our users didn’t need saving, they needed ingredients.</p>
+          <p class="cs-outcome"><strong>Result:</strong> two rounds of Maze testing shaped the app, and round two validated most of it.</p>
+          <ul class="tags"><li>USER RESEARCH</li><li>FIGMA PROTOTYPE</li><li>GROUP PROJECT</li><li>UX DESIGN</li><li>LEAN UX</li></ul>
+        </div>
+        <figure class="cs-hero-img"><img src="images/assets/roots/roots_casestudy_hero-image.jpg" alt="A hand holding a phone showing the Roots app home screen with a Japanese curry recipe" width="350" height="262"></figure>
+      </div>
+      <dl class="cs-meta">
+        <div><dt>role</dt><dd>Lead UX researcher</dd></div>
+        <div><dt>timeline</dt><dd>4 weeks</dd></div>
+        <div><dt>team</dt><dd>Group lean UX project, 3 people, rotating project manager</dd></div>
+        <div><dt>tools</dt><dd>FigJam, Figma, Google Forms, Maze, Canva, Google Docs, Claude AI</dd></div>
+      </dl>
+    </div>
+    <div class="wrap cs-layout">
+      <nav class="cs-toc" aria-label="On this page"><ul><li><a href="#glance">at a glance</a></li><li><a href="#try">try it</a></li><li><a href="#why">problem</a></li><li><a href="#decisions">decisions</a></li><li><a href="#iterating">testing + iterating</a></li><li><a href="#final">final design</a></li><li><a href="#reflection">takeaway</a></li></ul></nav>
+      <div class="cs-body">
+      <section class="cs-sec" id="glance">
+        <h2>at a glance</h2>
+        <div class="cs-tldr"><div><span class="hand">the problem</span><p>People who want to reconnect with a food tradition, or explore someone else’s, are held back less by lack of desire than by practical barriers: finding authentic ingredients, knowing how a dish should look and taste, and reaching the people who know.</p></div><div><span class="hand">what I did</span><p>As lead UX researcher on a 3-person lean UX team, I surveyed 8 people, built the persona and empathy maps, and designed the Explore, Saved and Community screens.</p></div><div><span class="hand">what changed</span><p>All 3 round-one testers wanted an intro to the app. We added guidance instead of rebuilding, and in round two 100% understood the app’s purpose.</p></div></div><ul class="cs-stats"><li><strong class="count" data-to="8" data-suffix="" data-dec="0">8</strong><span>survey responses</span></li><li><strong class="count" data-to="87.5" data-suffix="%" data-dec="1">87.5%</strong><span>would use a tool to find authentic ingredients</span></li><li><strong class="count" data-to="2" data-suffix="" data-dec="0">2</strong><span>rounds of Maze testing</span></li><li><strong class="count" data-to="3" data-suffix="" data-dec="0">3</strong><span>screens and flows I designed</span></li></ul>
+      </section>
+      <section class="cs-sec" id="try">
+        <h2>try it first</h2>
+        <p>Roots is a cultural food map and recipe app: find authentic ingredients, growers and community kitchens, and keep the story behind every dish. Explore it here, then read why it works this way.</p><div class="cs-proto">
+          <span class="hand">go on, tap around!</span>
+          <div class="cs-proto-frame">
+            <iframe src="https://embed.figma.com/proto/B6ViZ70Ywn3SFNxpjtiSI8/UX_UI2_term_proj?node-id=530-3064&amp;starting-point-node-id=530%3A3396&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1&amp;hotspot-hints=0&amp;embed-host=share" title="Interactive Roots prototype" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p class="cs-proto-note">Tap the screens to explore the app, right here in the page.</p>
+        </div>
+      </section>
+      <section class="cs-sec" id="why">
+        <h2>the problem: our users didn’t need saving, they needed ingredients</h2>
+        <p>Lean UX says to treat everything you believe as an assumption. We wrote ours down, then asked 8 people to tell us we were wrong. The survey changed our minds:</p><figure class="cs-fig "><img src="images/assets/roots/user-survey-data.png" alt="Survey results on motivations for exploring other cultures’ recipes, interest in cultural stories, and demand for an ingredient-finding tool" width="1224" height="691" loading="lazy"></figure><p>We assumed users were losing their cultural identity. Only <strong>37.5%</strong> felt their traditions were getting harder to maintain, but <strong>87.5%</strong> would use a tool to find authentic ingredients, growers and community kitchens.</p><blockquote class="callout"><span class="tape"></span><p>How might we make it easier to find the ingredients, the know-how and the people behind a dish, so anyone can practice or discover a food tradition?</p><span class="hand">the question</span></blockquote><p class="cs-more"><a href="roots-process.html#research">See the assumptions, Crazy 8s, personas and empathy maps →</a></p>
+      </section>
+      <section class="cs-sec" id="decisions">
+        <h2>three decisions that shaped the app</h2>
+        <div class="cs-decision"><span class="hand">decision 1</span><h3>lead with a map, and tuck the history inside each recipe</h3><div class="cs-decision-body"><dl class="cs-dl"><div><dt>what I heard</dt><dd>Interest in dish stories was split (half rated it a 4, a quarter a 1 or 2), but 87.5% wanted help finding ingredients.</dd></div><div><dt>what we designed</dt><dd>A cultural food map as the core feature, with the story behind each dish living inside its recipe.</dd></div><div><dt>why</dt><dd>We reframed the problem from “identity is being lost” to “practicing tradition is too hard,” and built for what people would actually use.</dd></div></dl><div class="cs-decision-figs"><figure style="width:300px" class="cs-fig "><img src="images/assets/roots/explore_screens_mockup.jpg" alt="Mockups of the Home Explore and Global Explore map screens" width="375" height="250" loading="lazy"></figure></div></div></div><div class="cs-decision"><span class="hand">decision 2</span><h3>one continuous map for heritage seekers and curious cooks</h3><div class="cs-decision-body"><dl class="cs-dl"><div><dt>what I heard</dt><dd>Curiosity about other cultures’ food was a big motivator too, so our two personas needed one space.</dd></div><div><dt>what we designed</dt><dd>A Home and Global toggle on one map, with Dish and Ingredient pins, filters, and region cards with “Recipe” or “Shop Near Me.”</dd></div><div><dt>why</dt><dd>Both groups can explore their own culture or someone else’s. The drag-and-explore feel borrows from Google Maps, so there’s nothing new to learn.</dd></div></dl><div class="cs-decision-figs"><figure style="width:300px" class="cs-fig "><img src="images/assets/roots/my_screens.jpg" alt="Mockups of the Home Explore map, the Roots Community feed and the Saved Recipes screen" width="375" height="250" loading="lazy"></figure></div></div></div><div class="cs-decision"><span class="hand">decision 3</span><h3>a community feed that feels like asking around the table</h3><div class="cs-decision-body"><dl class="cs-dl"><div><dt>what I heard</dt><dd>Family and friends were still the top recipe source (37.5%).</dd></div><div><dt>what we designed</dt><dd>Posts framed as open questions and memory prompts, with origin and region tags and comment previews inline.</dd></div><div><dt>why</dt><dd>The app should support that exchange, not try to replace it. It borrows from Reddit and Facebook threads people already know.</dd></div></dl><div class="cs-decision-figs"><figure style="width:300px" class="cs-fig "><img src="images/assets/roots/community_screens_mockup.jpg" alt="Mockups of the Roots Community feed and Create a Post screen" width="375" height="250" loading="lazy"></figure></div></div></div><p class="cs-more"><a href="roots-process.html#design">See the shared Figma file, team roles and my screen rationale →</a></p>
+      </section>
+      <section class="cs-sec" id="iterating">
+        <h2>testing and iterating: we added guidance, and tested again</h2>
+        <p>Round one had 3 testers. Everyone finished onboarding to the recipe in just under 4 minutes, but <strong>all 3 (100%)</strong> said they’d want an explanation of the app at the start. Nobody got lost, but the app wasn’t introducing itself.</p><blockquote class="callout"><span class="tape"></span><p>A passing task and a confident tester aren’t the same thing. This time I knew to listen to what testers actually said.</p><span class="hand">the lesson</span></blockquote><p><strong>what we did:</strong> we checked in with our instructor on whether to re-scope or adjust. The advice was to keep the scope and add clearer guidance. So we added a 3-step tooltip with a video demo on the Home and Global Explore screens, an app mission statement in onboarding, and hints on the recipe screen. We left onboarding and recipe navigation alone, and built out the Explore map for round two.</p><figure class="cs-fig "><img src="images/assets/roots/mvp-annotated-changes-after-maze01.png" alt="The MVP screens with annotated changes made after the first Maze test" width="1209" height="882" loading="lazy"></figure><div class="cs-two"><div><span class="hand">round one</span><p>3 of 3 testers wanted a clearer explanation of the app’s purpose.</p></div><div><span class="hand">round two</span><p>100% understood the purpose of the app, and 100% said they would use an app like Roots.</p></div></div><p><strong>what’s still open:</strong> only 40% found the map easy to navigate, the Home and Global toggle was too small, and 60% missed the ingredient check-off. Those are next on the list.</p><p class="cs-more"><a href="roots-process.html#testing">see all four Maze results →</a></p>
+      </section>
+      <section class="cs-sec" id="final">
+        <h2>the final design and style guide</h2>
+        <figure class="cs-fig "><img src="images/assets/roots/recipe_flow_mockup.jpg" alt="Mockups of the Home Explore map, a recipe preview card and the Japanese Curry recipe" width="375" height="250" loading="lazy"></figure><figure class="cs-fig wide"><img src="images/assets/roots/roots_styleguide.png" alt="The Roots style guide showing the logo, colour palette, typography and components" width="1341" height="307" loading="lazy"></figure>
+      </section>
+      <section class="cs-sec" id="reflection">
+        <h2>the takeaway: what I learned running lean UX with a team</h2>
+        <ul class="cs-list"><li><strong>An assumption is just a guess until someone tells you otherwise.</strong> We assumed users were losing their culture. The data said they were losing access.</li><li><strong>A passing test still needs a listening ear.</strong> Everyone finished the flow, and everyone still wanted an intro.</li><li><strong>Small samples are a starting point.</strong> Eight responses and three testers give direction, not proof. Next time I’d recruit more heritage seekers outside our own circles.</li><li><strong>Design for the people, not instead of them.</strong> The community feed is built to feel like asking around the table.</li></ul>
+      </section>
+      </div>
+    </div>
+    <div class="wrap"><div class="cs-deep"><span class="hand">want the whole story?</span><h2>The full Roots process</h2><p>Team roles, assumptions, Crazy 8s, survey results, personas, empathy maps, wireframes and all four Maze tests.</p><a class="btn" href="roots-process.html">read the full process</a></div></div>
+    <div class="wrap">
+      <aside class="cs-cta" aria-labelledby="cta-title">
+        <span class="hand">liked what you saw?</span>
+        <h2 id="cta-title">Let’s chat about working together.</h2>
+        <p>I’m looking for a UX/UI co-op or internship starting January 2027. Send me a message, I’d love to hear from you!</p>
+        <div class="cs-cta-actions">
+          <button type="button" class="btn copy-email" data-email="aleahbwdesigns@gmail.com" aria-label="Copy my email address">copy my email</button>
+          <a class="btn ghost" href="https://www.linkedin.com/in/aleah-braet-wozak-6451a63a9/" target="_blank" rel="noopener noreferrer">message me on LinkedIn</a>
+          <a class="btn ghost" href="https://www.instagram.com/azaleah_designs/" target="_blank" rel="noopener noreferrer">dm me on Instagram</a>
+        </div>
+      </aside>
+    </div>
+    <div class="cs-next wrap">
+      <span class="hand">next up</span>
+      <a href="irl.html">irl →</a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="foot-top" aria-hidden="true"></div>
+  <div class="foot-bottom">
+    <p class="foot-note">why not say hi?</p>
+    <div class="contact-bar">
+      <a href="https://www.instagram.com/azaleah_designs/" target="_blank" rel="noopener noreferrer">dm me! <svg aria-hidden="true" focusable="false" width="31" height="30" viewBox="0 0 31 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.58523 22.9111C1.93347 20.8356 2.2406 18.6492 1.96623 16.5259C1.73268 14.7204 1.30262 4.99637 2.79126 3.55678C5.44617 0.989164 25.1798 -0.43029 27.9624 3.15783C29.9831 5.76306 29.6129 10.8716 29.6129 13.9322C29.6129 17.2379 30.4057 22.3442 27.7559 24.9063C23.769 28.762 9.39995 28.3993 4.02923 27.1011M1.89072 11.7911C3.91078 11.1057 9.67244 12.2109 9.89624 11.7507C10.4605 10.5904 11.9081 8.17019 15.4529 7.50556C17.9417 7.0389 21.6475 7.50556 22.8408 9.88272C28.6994 21.554 16.3139 24.9899 12.7771 23.1359C9.64829 21.4959 9.89624 19.2755 9.89624 17.5397M14.4898 12.7022C15.1565 11.9871 16.5261 11.0311 17.5896 11.2905C20.9414 12.1082 20.8853 18.4729 17.3828 19.1568C14.0939 19.7986 11.6146 15.1139 14.4898 13.7106M24.8909 11.7349C25.757 11.6181 28.5467 11.718 29.391 11.5723M25.9741 6.88218V6.66603M7 28.1547H23.5392C26.8529 28.1547 29.5392 25.4684 29.5392 22.1547V8.04083C29.5392 4.72712 26.8529 2.04083 23.5392 2.04083H7C3.68629 2.04083 1 4.72712 1 8.04083V22.1547C1 25.4684 3.68629 28.1547 7 28.1547Z" stroke="#D02670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
+      <a href="https://www.linkedin.com/in/aleah-braet-wozak-6451a63a9/" target="_blank" rel="noopener noreferrer">lets connect! <svg aria-hidden="true" focusable="false" width="31" height="29" viewBox="0 0 31 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.55771 23.6501C2.53577 20.9542 1.20367 4.2384 2.3304 2.36622C2.84588 1.50956 26.2301 -0.196788 27.7839 2.31366C29.3377 4.82401 29.3377 26.4611 27.1321 27.3365C23.8457 28.6409 9.27812 27.6786 4.81779 27.3365M9.14766 21.1844C9.43973 18.1278 9.14766 15.0717 9.14766 12.0097M9.01785 8.20871C9.01785 7.90856 9.14766 8.0648 9.14766 7.81551M14.34 12.0097C14.1424 15.008 14.2291 18.0408 14.2291 21.0534M14.34 14.557C14.34 13.2598 15.9545 12.2114 16.8716 11.9806C22.7548 10.5002 22.4002 13.5441 22.1404 20.9223M7 27.1548H23.5392C26.8529 27.1548 29.5392 24.4685 29.5392 21.1548V7.04089C29.5392 3.72719 26.8529 1.04089 23.5392 1.04089H7C3.68629 1.04089 1 3.72719 1 7.04089V21.1548C1 24.4685 3.68629 27.1548 7 27.1548Z" stroke="#D02670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
+      <button type="button" class="copy-email" data-email="aleahbwdesigns@gmail.com" data-tip="email me to see my resume!" aria-label="Copy my email address">email me! <svg aria-hidden="true" focusable="false" width="32" height="29" viewBox="0 0 32 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.75888 25.42C9.70834 25.4477 8.56066 27.9592 8.22406 27.9592C7.24313 27.9592 7.11555 25.6387 6.27657 25.3437C6.19728 25.3155 2.83468 26.3961 1.81464 24.7584C0.794606 23.1206 0.606703 4.61909 1.98157 3.34444C3.35643 2.06982 28.0125 1.08192 29.3127 3.16487C29.9234 4.1433 30.4852 22.7247 29.3271 23.8933C26.5518 26.4317 16.3507 24.98 11.4388 25.3457M7.57398 27.1139H24.1132C27.4269 27.1139 30.1132 24.4276 30.1132 21.1139V7C30.1132 3.68629 27.4269 1 24.1132 1H7.57397C4.26027 1 1.57397 3.68629 1.57397 7V21.1139C1.57397 24.4276 4.26027 27.1139 7.57398 27.1139Z" stroke="#D02670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></button>
+    </div>
+    <img class="foot-logo" src="images/heart_star_logo.svg" alt="">
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="lightbox.js"></script>
+</body>
+</html>

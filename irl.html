@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="images/a_logo.svg">
+<title>irl | Aleah Braet-Wozak</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Sofia+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Aleah Braet-Wozak, home"><img src="images/aleah_logo.svg" alt="Aleah"></a>
+    <nav aria-label="Main"><a href="ux.html" aria-current="page">ux design</a><a href="visual.html">visual design</a><a href="about.html">about me</a><a href="connect.html">let’s connect!</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="cs-progress" aria-hidden="true"><span></span></div>
+  <article class="cs cs-irl">
+    <div class="cs-hero wrap">
+      <a class="cs-back" href="ux.html">← all ux projects</a>
+      <div class="cs-hero-top">
+        <div>
+          <h1>irl: a campus-based social app</h1>
+          <p class="cs-hook">I moved to a new city, knew no one, and designed an app about it (my first UX project, flaws and all)</p>
+          <p class="cs-outcome"><strong>Result:</strong> 100% of testers completed the join flow, and testing led to one clear fix.</p>
+          <ul class="tags"><li>USER RESEARCH</li><li>FIGMA PROTOTYPE</li><li>SOLO PROJECT</li><li>UI DESIGN</li></ul>
+        </div>
+        <figure class="cs-hero-img"><img src="images/assets/irl/3-main-screens.jpg" alt="Three main irl app screens on phones" width="375" height="250"></figure>
+      </div>
+      <dl class="cs-meta">
+        <div><dt>role</dt><dd>UX researcher + designer</dd></div>
+        <div><dt>timeline</dt><dd>3 weeks</dd></div>
+        <div><dt>team</dt><dd>Solo project</dd></div>
+        <div><dt>tools</dt><dd>Figma, Maze, Google Forms, Instagram stories, FigJam</dd></div>
+      </dl>
+    </div>
+    <div class="wrap cs-layout">
+      <nav class="cs-toc" aria-label="On this page"><ul><li><a href="#glance">at a glance</a></li><li><a href="#try">try it</a></li><li><a href="#problem">problem</a></li><li><a href="#decisions">decisions</a></li><li><a href="#testing">testing</a></li><li><a href="#final">final design</a></li><li><a href="#reflection">takeaway</a></li></ul></nav>
+      <div class="cs-body">
+      <section class="cs-sec" id="glance">
+        <h2>at a glance</h2>
+        <div class="cs-tldr"><div><span class="hand">the problem</span><p>Students new to a city want to meet people beyond class, but starting feels awkward, risky and hard to fit into a busy week.</p></div><div><span class="hand">what I did</span><p>Surveyed 26 students, built a persona, and designed a campus app for small, low-pressure “micro-hangouts” in Figma.</p></div><div><span class="hand">what changed</span><p>All 4 Maze testers completed the join flow. Testing exposed one confusing step, so I added a confirmation and a what-to-expect note.</p></div></div><ul class="cs-stats"><li><strong class="count" data-to="89" data-suffix="%" data-dec="0">89%</strong><span>of polled students wanted friends outside class</span></li><li><strong class="count" data-to="26" data-suffix="" data-dec="0">26</strong><span>survey responses</span></li><li><strong class="count" data-to="4" data-suffix="" data-dec="0">4</strong><span>Maze testers</span></li><li><strong class="count" data-to="100" data-suffix="%" data-dec="0">100%</strong><span>join-flow success</span></li></ul>
+      </section>
+      <section class="cs-sec" id="try">
+        <h2>try it first</h2>
+        <p>irl is a campus app for small, spontaneous, in-person hangouts of 1 to 5 people. Built by a university student, for university students. Explore the prototype, then read why it works the way it does.</p><div class="cs-proto"><span class="hand">go on, tap around!</span><div class="cs-proto-frame"><iframe src="https://embed.figma.com/proto/ErVryIXbthzKeOAfCmmjAe/PHASE2-irl-app?node-id=37-403&amp;starting-point-node-id=37%3A403&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1&amp;hotspot-hints=0&amp;embed-host=share" title="Interactive irl prototype" loading="lazy" allowfullscreen></iframe></div><p class="cs-proto-note">Tap the screens to explore the app, right here in the page.</p></div>
+      </section>
+      <section class="cs-sec" id="problem">
+        <h2>the problem: the hard part is starting</h2>
+        <p>I moved to Vancouver knowing no one and wanted to meet people beyond my class. So I asked other students, through an Instagram story poll (89% were interested) and a 26-person survey, what gets in the way.</p><p>Students aren’t antisocial, they’re stuck. <strong>80.8%</strong> only meet people through class, and <strong>53.8%</strong> said talking to new people feels awkward.</p><figure class="cs-fig "><img src="images/assets/irl/mostdifficultaboutmakingfriendsinnuni.png" alt="Bar chart of the most difficult things about making friends at university" width="739" height="322" loading="lazy"><figcaption class="hand">what students said is hardest</figcaption></figure><blockquote class="callout"><span class="tape"></span><p>How do we lower the friction, stress and risk of meeting new people in person, so students can show up to small moments of connection?</p><span class="hand">the question</span></blockquote><p class="cs-more"><a href="irl-process.html#research">See all the research, personas and journey maps →</a></p>
+      </section>
+      <section class="cs-sec" id="decisions">
+        <h2>three decisions that shaped the app</h2>
+        <div class="cs-decision"><span class="hand">decision 1</span><h3>make a live map the home screen</h3><div class="cs-decision-body"><dl class="cs-dl"><div><dt>what I heard</dt><dd>15.4% don’t know where to meet people, and 42.3% are too busy.</dd></div><div><dt>what I designed</dt><dd>A campus map showing hangouts happening right now, filtered by your live status.</dd></div><div><dt>why</dt><dd>Joining takes a couple of taps and fits between classes, so showing up feels low-risk.</dd></div></dl><div class="cs-decision-figs"><figure class="cs-fig "><img src="images/assets/irl/01-map-screen.png" alt="The Home map screen" width="381" height="763" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/01-status-card-screen.png" alt="The Status and Settings screen" width="394" height="763" loading="lazy"></figure></div></div></div><div class="cs-decision"><span class="hand">decision 2</span><h3>take the awkward out of the first message</h3><div class="cs-decision-body"><dl class="cs-dl"><div><dt>what I heard</dt><dd>53.8% said talking to people feels awkward, and 61.5% rated safety and trust as important.</dd></div><div><dt>what I designed</dt><dd>Pre-typed intros, shared-interest icebreakers, compatibility shown up front, and student-only ID verification.</dd></div><div><dt>why</dt><dd>You know who you’d be meeting before you go, and you never have to start from a blank message.</dd></div></dl><div class="cs-decision-figs"><figure class="cs-fig cs-video"><video src="images/assets/irl/02-map-to-hangout-demo.mp4" poster="images/assets/irl/02-map-to-hangout-poster.jpg" width="390" height="766" autoplay loop muted playsinline preload="metadata" aria-label="Demo: tapping a hangout on the map and joining it"></video></figure></div></div></div><div class="cs-decision"><span class="hand">decision 3</span><h3>make friendship opt-in, then step back</h3><div class="cs-decision-body"><dl class="cs-dl"><div><dt>what I heard</dt><dd>30.8% find it hard to deepen connections.</dd></div><div><dt>what I designed</dt><dd>“Locked-in” friends: both people accept, which unlocks Duo Mode. Where you and a friend can start a hangout bubble together, that others can join. You can remove someone anytime.</dd></div><div><dt>why</dt><dd>The app is the catalyst for connection, not the place it lives. It gets people in the same room, then lets real life do the rest.</dd></div></dl><div class="cs-decision-figs"><figure class="cs-fig "><img src="images/assets/irl/03-lockedin-friend-screen.png" alt="The Locked-in friend screen" width="407" height="766" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/03-lockedin-chats-screen.png" alt="The Locked-in chats screen" width="385" height="769" loading="lazy"></figure></div></div></div><p class="cs-more"><a href="irl-process.html#design">see the user flow, sketches and wireframes →</a></p>
+      </section>
+      <section class="cs-sec" id="testing">
+        <h2>testing: what worked, and what didn’t</h2>
+        <p>I tested the prototype in Maze with 4 testers across three tasks: free-roam, starting a chat, and joining a hangout, the flow the whole app is built around.</p><ul class="cs-stats three"><li><strong class="count" data-to="8.8" data-suffix="/10" data-dec="1">8.8/10</strong><span>join flow: ease and low anxiety</span></li><li><strong class="count" data-to="8.5" data-suffix="/10" data-dec="1">8.5/10</strong><span>messaging: how intuitive</span></li><li><strong class="count" data-to="33.7" data-suffix="%" data-dec="1">33.7%</strong><span>misclick rate</span></li></ul><div class="cs-two"><div><span class="hand">worked</span><p>All 4 testers completed the join flow. One loved that the app suggests what to say, which is exactly the awkwardness the survey pointed to.</p></div><div><span class="hand">didn’t</span><p>Even with 100% success, a 33.7% misclick rate meant people wandered. I gave no intro or hints, the radial nav felt jarring, and some hesitated at the join step.</p></div></div><p><strong>the fix I made:</strong> a confirmation state after tapping join, plus a short what-to-expect note (who’s going, what to bring), checked with my instructor before final.</p><figure class="cs-fig "><img src="images/assets/irl/prototypetest03.png" alt="Maze test results for the irl prototype" width="1727" height="759" loading="lazy"></figure><p class="cs-more"><a href="irl-process.html#testing">See the full test results and my to-do list →</a></p>
+      </section>
+      <section class="cs-sec" id="final">
+        <h2>the final MVP design</h2>
+        <p>A live status card filters hangouts to the ones that match where you’re at, socially and emotionally, in the moment. It’s a tool that removes just enough friction to get students into the same room.</p><div class="cs-gallery three"><figure class="cs-fig "><img src="images/assets/irl/3-main-screens.jpg" alt="Mockups of three main irl screens on phones" width="375" height="250" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/locked-in-settings-screens.jpg" alt="Mockups of the Locked-in and Settings screens" width="375" height="250" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/splash-map-screens.jpg" alt="Mockups of the irl splash and map screens" width="375" height="250" loading="lazy"></figure></div><figure class="cs-fig wide"><img src="images/assets/irl/irl_styleguide.png" alt="The irl style guide" width="1351" height="817" loading="lazy"></figure>
+      </section>
+      <section class="cs-sec" id="reflection">
+        <h2>the takeaway: my first UX project, flaws and all</h2>
+        <p>This was my first UX project, and I’m proud of how far it got. Looking at <a href="roots.html">Roots</a>, I can see the things I wasn’t sure about here, like guiding users and testing more than once, are now part of my process from the start.</p><ul class="cs-list"><li><strong>Listen first.</strong> I assumed students needed more events. They told me the hard part is starting.</li><li><strong>A passing test isn’t a working product.</strong> 100% success meant people could finish the task, not that it felt good.</li><li><strong>Research beyond my circle next time.</strong> My 26 responses and 4 testers all came from people who know me.</li></ul><blockquote class="callout"><span class="tape"></span><p>“Good design is invisible!! … but a few tooltips never hurt.”</p><span class="hand">what I learned</span></blockquote>
+      </section>
+      </div>
+    </div>
+    <div class="wrap"><div class="cs-deep"><span class="hand">want the whole story?</span><h2>The full irl process</h2><p>Research, survey charts, persona, journey map, user flow, wireframes and my full testing notes.</p><a class="btn" href="irl-process.html">read the full process</a></div></div>
+    <div class="wrap">
+      <aside class="cs-cta" aria-labelledby="cta-title">
+        <span class="hand">liked what you saw?</span>
+        <h2 id="cta-title">Let’s chat about working together.</h2>
+        <p>I’m looking for a UX/UI co-op or internship starting January 2027. Send me a message, I’d love to hear from you!</p>
+        <div class="cs-cta-actions">
+          <button type="button" class="btn copy-email" data-email="aleahbwdesigns@gmail.com" aria-label="Copy my email address">copy my email</button>
+          <a class="btn ghost" href="https://www.linkedin.com/in/aleah-braet-wozak-6451a63a9/" target="_blank" rel="noopener noreferrer">message me on LinkedIn</a>
+          <a class="btn ghost" href="https://www.instagram.com/azaleah_designs/" target="_blank" rel="noopener noreferrer">dm me on Instagram</a>
+        </div>
+      </aside>
+    </div>
+    <div class="cs-next wrap">
+      <span class="hand">next up</span>
+      <a href="roots.html">Roots →</a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="foot-top" aria-hidden="true"></div>
+  <div class="foot-bottom">
+    <p class="foot-note">why not say hi?</p>
+    <div class="contact-bar">
+      <a href="https://www.instagram.com/azaleah_designs/" target="_blank" rel="noopener noreferrer">dm me! <svg aria-hidden="true" focusable="false" width="31" height="30" viewBox="0 0 31 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.58523 22.9111C1.93347 20.8356 2.2406 18.6492 1.96623 16.5259C1.73268 14.7204 1.30262 4.99637 2.79126 3.55678C5.44617 0.989164 25.1798 -0.43029 27.9624 3.15783C29.9831 5.76306 29.6129 10.8716 29.6129 13.9322C29.6129 17.2379 30.4057 22.3442 27.7559 24.9063C23.769 28.762 9.39995 28.3993 4.02923 27.1011M1.89072 11.7911C3.91078 11.1057 9.67244 12.2109 9.89624 11.7507C10.4605 10.5904 11.9081 8.17019 15.4529 7.50556C17.9417 7.0389 21.6475 7.50556 22.8408 9.88272C28.6994 21.554 16.3139 24.9899 12.7771 23.1359C9.64829 21.4959 9.89624 19.2755 9.89624 17.5397M14.4898 12.7022C15.1565 11.9871 16.5261 11.0311 17.5896 11.2905C20.9414 12.1082 20.8853 18.4729 17.3828 19.1568C14.0939 19.7986 11.6146 15.1139 14.4898 13.7106M24.8909 11.7349C25.757 11.6181 28.5467 11.718 29.391 11.5723M25.9741 6.88218V6.66603M7 28.1547H23.5392C26.8529 28.1547 29.5392 25.4684 29.5392 22.1547V8.04083C29.5392 4.72712 26.8529 2.04083 23.5392 2.04083H7C3.68629 2.04083 1 4.72712 1 8.04083V22.1547C1 25.4684 3.68629 28.1547 7 28.1547Z" stroke="#D02670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
+      <a href="https://www.linkedin.com/in/aleah-braet-wozak-6451a63a9/" target="_blank" rel="noopener noreferrer">lets connect! <svg aria-hidden="true" focusable="false" width="31" height="29" viewBox="0 0 31 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.55771 23.6501C2.53577 20.9542 1.20367 4.2384 2.3304 2.36622C2.84588 1.50956 26.2301 -0.196788 27.7839 2.31366C29.3377 4.82401 29.3377 26.4611 27.1321 27.3365C23.8457 28.6409 9.27812 27.6786 4.81779 27.3365M9.14766 21.1844C9.43973 18.1278 9.14766 15.0717 9.14766 12.0097M9.01785 8.20871C9.01785 7.90856 9.14766 8.0648 9.14766 7.81551M14.34 12.0097C14.1424 15.008 14.2291 18.0408 14.2291 21.0534M14.34 14.557C14.34 13.2598 15.9545 12.2114 16.8716 11.9806C22.7548 10.5002 22.4002 13.5441 22.1404 20.9223M7 27.1548H23.5392C26.8529 27.1548 29.5392 24.4685 29.5392 21.1548V7.04089C29.5392 3.72719 26.8529 1.04089 23.5392 1.04089H7C3.68629 1.04089 1 3.72719 1 7.04089V21.1548C1 24.4685 3.68629 27.1548 7 27.1548Z" stroke="#D02670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
+      <button type="button" class="copy-email" data-email="aleahbwdesigns@gmail.com" data-tip="email me to see my resume!" aria-label="Copy my email address">email me! <svg aria-hidden="true" focusable="false" width="32" height="29" viewBox="0 0 32 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.75888 25.42C9.70834 25.4477 8.56066 27.9592 8.22406 27.9592C7.24313 27.9592 7.11555 25.6387 6.27657 25.3437C6.19728 25.3155 2.83468 26.3961 1.81464 24.7584C0.794606 23.1206 0.606703 4.61909 1.98157 3.34444C3.35643 2.06982 28.0125 1.08192 29.3127 3.16487C29.9234 4.1433 30.4852 22.7247 29.3271 23.8933C26.5518 26.4317 16.3507 24.98 11.4388 25.3457M7.57398 27.1139H24.1132C27.4269 27.1139 30.1132 24.4276 30.1132 21.1139V7C30.1132 3.68629 27.4269 1 24.1132 1H7.57397C4.26027 1 1.57397 3.68629 1.57397 7V21.1139C1.57397 24.4276 4.26027 27.1139 7.57398 27.1139Z" stroke="#D02670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></button>
+    </div>
+    <img class="foot-logo" src="images/heart_star_logo.svg" alt="">
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="lightbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+diff --git a/style.css b/style.css
+index fa622df..9bcdb72 100644
+--- a/style.css
++++ b/style.css
+@@ -255,8 +255,8 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
+ .cs-next a:hover{color:var(--accent)}
+ @media (max-width:860px){
+   .cs-meta{grid-template-columns:1fr 1fr}
+-  .cs-layout{grid-template-columns:1fr}
+-  .cs-toc{position:static;overflow-x:auto}
++  .cs-layout{grid-template-columns:minmax(0,1fr)}
++  .cs-toc{position:static;overflow-x:auto;max-width:100%}
+   .cs-toc ul{display:flex;gap:.6rem}
+   .cs-toc a{white-space:nowrap;border:1px solid var(--line);padding:.2rem .8rem;border-radius:99px}
+   .cs-gallery{grid-template-columns:1fr}

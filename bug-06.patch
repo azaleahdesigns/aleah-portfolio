@@ -1,0 +1,22 @@
+diff --git a/about.html b/about.html
+index 6b8b1fd..2bed734 100644
+--- a/about.html
++++ b/about.html
+@@ -46,7 +46,7 @@
+       <div class="ab-photo"><img src="images/about-me-collage.webp" alt="Aleah with a digital camera in a mirror selfie, on a torn piece of denim with sparkly silver stars" width="734" height="978"></div>
+       <div class="ab-bio">
+         <p>I’ve been making things for people long before I knew design was a career. As a kid, that meant drawings for my little sisters, stories inspired by the fantasy worlds I got lost in, and songs scribbled into notebooks beside my guitar. Now it means designing apps, brands, print pieces and murals for real people.</p>
+-        <p>I’m a UX/UI and visual design student at BCIT, but <span class="scrib">at heart I’m a storyteller</span>. I’m obsessed with the way design makes people feel. Whether I’m designing a campus hangout app, a recipe app that preserves cultural food traditions, or a seating chart for a wedding, I’m chasing the same moment: someone feeling <span class="scrib">understood, excited, connected or inspired</span>.</p>
++        <p>I’m a UX/UI and visual design student at BCIT, but <span class="scrib">at heart I’m a storyteller</span>. Whether I’m designing a campus hangout app, a recipe app that preserves cultural food traditions, or a seating chart for a wedding, I’m chasing the same moment: someone feeling <span class="scrib">understood, excited, connected or inspired</span>.</p>
+         <p>I moved from Calgary to Vancouver for school in 2025, and I still work in restaurants on the side. Hospitality taught me my favourite design skill: <span class="scrib">read the room before the brief</span>. Notice who’s at the table, what they need and how they want to feel, then make it happen.</p>
+         <p>I thrive in collaborative spaces, love bouncing ideas around a table, and firmly believe the best work gets better every time another perspective touches it!</p>
+       </div>
+@@ -74,7 +74,7 @@
+         <span class="fl-tip tip-wrap" tabindex="0" role="img" data-tip="fun fact: i love travel and go as much as i can" aria-label="Three polaroid photos from my travels" style="--l:16;--t:438;--ow:152.3;--oh:265.4;--iw:147.9;--ih:262.9;--r:-0.97deg;"><img decoding="async" src="images/assets/decals/3_polaroid_scattered.webp" alt=""></span>
+         <span class="fl-tip " tabindex="0" role="img" data-tip="my songwriting tool" aria-label="My acoustic guitar" style="--l:625;--t:472.5;--ow:202.3;--oh:333.3;--iw:151;--ih:312;--r:9.89deg;--s:2px 4px 5px rgba(0,0,0,.5)"><img decoding="async" src="images/assets/decals/acoustic-guitar.webp" alt=""></span>
+         <span class="fn" style="--cx:905;--t:481;--w:130">my favourite book i’ve ever read so far<br>★ ★ ★ ★ ★</span>
+-        <span class="fn" style="--cx:858.03;--t:290;--w:93.37">go to lip stain</span>
++        <span class="fn" style="--cx:858.03;--t:290;--w:93.37">go-to lip stain</span>
+         <span class="fn" style="--cx:739.34;--t:385;--w:80">wired so i never lose them</span>
+         <span class="fn" style="--cx:695;--t:-27;--w:94">bag that goes with me everywhere!</span>
+         <span class="fn" style="--cx:561;--t:96;--w:228">the MACHINE!!<br>my life, my work, my passions all in one piece of expensive metal!</span>

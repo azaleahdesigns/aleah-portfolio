@@ -1,0 +1,8 @@
+diff --git a/.htaccess b/.htaccess
+new file mode 100644
+index 0000000..e63de13
+--- /dev/null
++++ b/.htaccess
+@@ -0,0 +1,2 @@
++# Show the custom 404 page for missing URLs
++ErrorDocument 404 /404.html

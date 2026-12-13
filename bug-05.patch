@@ -1,0 +1,47 @@
+diff --git a/visual.html b/visual.html
+index 18aaf4f..3d04dc7 100644
+--- a/visual.html
++++ b/visual.html
+@@ -114,7 +114,7 @@
+       <h3>mural 1: “Shaping You”</h3>
+       <figure class="cs-fig "><img src="images/assets/murals/mural01_final.webp" alt="Final mural: two hands holding a luminous globe inside a colourful maze of flowing lines that shift from loose to geometric" width="1866" height="885" loading="lazy"></figure>
+       <dl class="cs-dl"><div><dt>the idea</dt><dd>Growth isn’t a linear process. Especially in a place like BCIT, where students are constantly evolving and discovering new paths. I wanted this piece to communicate the transformative power of education and personal development. It illustrates how BCIT quite literally shapes its learners by guiding raw potential and drive (represented by the organic lines) into confident, capable futures (represented by the organic turning geometric the closer they swirl towards the globe and hands).
+-</dd></div><div><dt>the symbol</dt><dd>A pair of pale blue cupped hands lift a luminous globe: this gesture symbolizes how collaboration fuels growth and success, as individuals who begin with only passion evolve into professionals who work alongside others to drive innovation and shared success. The hands lift and empower the future, embodied by the flowing, luminous globe that represents both the earth and the possibilities ahead. In elevating the globe, the hands echo BCIT’s mission to empower people, shape British Columbia, and inspire global progress through practical, 'hands-on' education (pun entended).
++</dd></div><div><dt>the symbol</dt><dd>A pair of pale blue cupped hands lift a luminous globe: this gesture symbolizes how collaboration fuels growth and success, as individuals who begin with only passion evolve into professionals who work alongside others to drive innovation and shared success. The hands lift and empower the future, embodied by the flowing, luminous globe that represents both the earth and the possibilities ahead. In elevating the globe, the hands echo BCIT’s mission to empower people, shape British Columbia, and inspire global progress through practical, 'hands-on' education (pun intended).
+ </dd></div><div><dt>the colour</dt><dd>The colour palette reinforces this narrative of growth and transformation. BCIT blue acts as an anchor, grounding the piece in the institution’s identity. Greens and teals evoke renewal and development, while warm yellows, oranges and pinks  introduce energy, optimism, and the warmth of human connection.</dd></div></dl>
+     </div>
+ 
+@@ -125,13 +125,13 @@
+       </dd></div><div><dt>the symbols</dt><ul class="cs-list">The mural features seven silhouettes, each symbolizing one of BCIT’s major areas of study:
+       <li>Applied & Natural Sciences — represented by a silhouette examining an Erlenmeyer flask</li>
+       <li>Business & Media — represented by two silhouettes in conversation</li>
+-      <li>Computing & IT — represented by a silhouettes working on a laptop</li>
++      <li>Computing & IT — represented by a silhouette working on a laptop</li>
+       <li>Engineering — represented by a silhouette holding a blueprint while working on a site</li>
+       <li>Health Sciences — represented by a practicing nurse using a stethoscope on another figure</li>
+       <li>Trades & Apprenticeships — represented by a silhouette of a carpenter working with a saw</li>
+       <li>Digital Arts, Media & Design — represented by a silhouette sketching on a tablet collaborating with others</li>
+       Instead of showing each program in lots of detail, each silhouette represents a simple, recognizable action that reflects what that department is all about. This lets the mural celebrate the wide range of programs at BCIT without feeling too busy or literal. I also chose to keep the silhouettes faceless and less detailed so people can see themselves in them, find a connection to their own program, and imagine their future career within the scenes shown.
+-      </dd></div><div><dt>the colour</dt><dd>Deep navy, the same navy as BCIT’s logo, is used for the final versions silhouttes, with a gradient applied to the flowing linework, aligning with BCIT's DAMD (Digital Arts, Media & Design) Program's recent branding. </dd></div></dl>
++      </dd></div><div><dt>the colour</dt><dd>Deep navy, the same navy as BCIT’s logo, is used for the final version’s silhouettes, with a gradient applied to the flowing linework, aligning with BCIT's DAMD (Digital Arts, Media & Design) Program's recent branding. </dd></div></dl>
+       </div>
+ 
+       <div class="modal-sec">
+@@ -139,7 +139,7 @@
+         <p>Designing for a real wall is a different problem from designing a poster:</p>
+         <ul class="cs-list">
+           <li>Each section was a different size, and most had “stuff” in the way, from a door to a wall outlet, that the design had to work around</li>
+-          <li>The provided wall drawing was set at 50% scale inside illustrator to accomodate the large project size in Illustrator, so everything had to be scaled up to 100% in post-production</li>
++          <li>The provided wall drawing was set at 50% scale in Illustrator to accommodate the large project size, so everything had to be scaled up to 100% in post-production</li>
+           <li>Every design needed an extra 2 inch margin added to each side of its width</li>
+           <li>Final files had to be submitted as PDFs at actual size, named with a specific format</li>
+           <li>All artwork had to be original, with properly licensed fonts and assets</li>
+@@ -355,7 +355,7 @@
+ 
+     <div class="modal-sec">
+       <h3>overview</h3>
+-      <p>I turned my cousin’s vision into a set of personalized print designs for her wedding: matchbox guest favours, a guest seating chart, and both the food and drink menus. I was the solo designer, from brand direction through illustration, layout and helping withprint production.</p>
++      <p>I turned my cousin’s vision into a set of personalized print designs for her wedding: matchbox guest favours, a guest seating chart, and both the food and drink menus. I was the solo designer, from brand direction through illustration, layout and helping with print production.</p>
+       <p>The goal was to create personalized, meaningful wedding print designs. It was also a test of my skills as a designer: working with a real client and producing professional assets for the first time.</p>
+       <p><strong>What this taught me:</strong> client communication, expanding on vector illustration, iterating on feedback, and getting designs print-ready.</p>
+     </div>

@@ -1,0 +1,179 @@
+diff --git a/connect.html b/connect.html
+index 1595243..d709d20 100644
+--- a/connect.html
++++ b/connect.html
+@@ -40,8 +40,8 @@
+ <main id="main" tabindex="-1" class="connect">
+   <h1 class="sec-title">⋆˚౨ৎ ⋆.˚ let’s connect! ⋆˚౨ৎ ⋆.˚ </h1>
+   <div class="notebook">
+-    <div class="nb-bookw" aria-hidden="true"><img class="nb-bl" src="images/Portfolio%20hero%20openframe.webp" alt=""><img class="nb-br" src="images/Portfolio%20hero%20openframe.webp" alt=""></div>
+-    <span class="nb-polaroid" tabindex="0" role="img" aria-label="Polaroid photo of Aleah. Seeking a Jan 2027 internship!" data-tip="seeking a Jan 2027 internship!"><img src="images/Polaroid%20pic%20about%20.png" alt=""></span>
++    <div class="nb-bookw" aria-hidden="true"><img class="nb-bl" src="images/portfolio-hero-openframe.webp" alt=""><img class="nb-br" src="images/portfolio-hero-openframe.webp" alt=""></div>
++    <span class="nb-polaroid" tabindex="0" role="img" aria-label="Polaroid photo of Aleah. Seeking a Jan 2027 internship!" data-tip="seeking a Jan 2027 internship!"><img src="images/polaroid-about.png" alt=""></span>
+     <div class="nb-text">
+       <p class="nb-title"><span class="w">Let’s</span> <span class="w">make</span> <span class="w">something</span> <span class="w">that</span> <em class="w nb-hl">connects<svg class="nb-scribble" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 6 C 20 1, 40 9, 60 4 S 90 6, 98 3" pathLength="1"/></svg></em> <span class="w">people!</span></p>
+       <p class="nb-body">Got a project, an event or just an idea, why not <mark class="nb-mark">shoot me a dm or email</mark>? I’d love to chat, I’m always open to collaborating and bouncing ideas!</p>
+diff --git a/images/assets/irl/IMG_2977.PNG b/images/assets/irl/irl-instagram-poll.png
+similarity index 100%
+rename from images/assets/irl/IMG_2977.PNG
+rename to images/assets/irl/irl-instagram-poll.png
+diff --git a/images/assets/irl/irl_wireframes.PNG b/images/assets/irl/irl-wireframes.png
+similarity index 100%
+rename from images/assets/irl/irl_wireframes.PNG
+rename to images/assets/irl/irl-wireframes.png
+diff --git a/images/assets/murals/IMG_5991.JPG b/images/assets/murals/mural-colour.jpg
+similarity index 100%
+rename from images/assets/murals/IMG_5991.JPG
+rename to images/assets/murals/mural-colour.jpg
+diff --git a/images/assets/murals/IMG_5991.webp b/images/assets/murals/mural-colour.webp
+similarity index 100%
+rename from images/assets/murals/IMG_5991.webp
+rename to images/assets/murals/mural-colour.webp
+diff --git a/images/assets/murals/IMG_5990.JPG b/images/assets/murals/mural-early-shapes.jpg
+similarity index 100%
+rename from images/assets/murals/IMG_5990.JPG
+rename to images/assets/murals/mural-early-shapes.jpg
+diff --git a/images/assets/murals/IMG_5987.JPG b/images/assets/murals/mural-line-work.jpg
+similarity index 100%
+rename from images/assets/murals/IMG_5987.JPG
+rename to images/assets/murals/mural-line-work.jpg
+diff --git a/images/assets/murals/IMG_5987.webp b/images/assets/murals/mural-line-work.webp
+similarity index 100%
+rename from images/assets/murals/IMG_5987.webp
+rename to images/assets/murals/mural-line-work.webp
+diff --git a/images/assets/murals/mural01_final sketch .png b/images/assets/murals/mural01-sketch.png
+similarity index 100%
+rename from images/assets/murals/mural01_final sketch .png
+rename to images/assets/murals/mural01-sketch.png
+diff --git a/images/assets/murals/mural01_final sketch .webp b/images/assets/murals/mural01-sketch.webp
+similarity index 100%
+rename from images/assets/murals/mural01_final sketch .webp
+rename to images/assets/murals/mural01-sketch.webp
+diff --git a/images/Polaroid pic about .png b/images/polaroid-about.png
+similarity index 100%
+rename from images/Polaroid pic about .png
+rename to images/polaroid-about.png
+diff --git a/images/Portfolio hero openframe.webp b/images/portfolio-hero-openframe.webp
+similarity index 100%
+rename from images/Portfolio hero openframe.webp
+rename to images/portfolio-hero-openframe.webp
+diff --git a/images/Sequin starz tile.webp b/images/sequin-stars-tile.webp
+similarity index 100%
+rename from images/Sequin starz tile.webp
+rename to images/sequin-stars-tile.webp
+diff --git a/images/skills/figjam_icon copy.png b/images/skills/figjam-icon.png
+similarity index 100%
+rename from images/skills/figjam_icon copy.png
+rename to images/skills/figjam-icon.png
+diff --git a/images/skills/html_icon.com.png b/images/skills/html-icon.png
+similarity index 100%
+rename from images/skills/html_icon.com.png
+rename to images/skills/html-icon.png
+diff --git a/images/skills/illsutrator_icon.png b/images/skills/illustrator-icon.png
+similarity index 100%
+rename from images/skills/illsutrator_icon.png
+rename to images/skills/illustrator-icon.png
+diff --git a/index.html b/index.html
+index 0ace136..e6cf15d 100644
+--- a/index.html
++++ b/index.html
+@@ -80,7 +80,7 @@
+       <div class="cards" tabindex="0" aria-label="Tools and skills">
+         <article class="skill"><div class="icons"><img src="images/skills/figma_logo_icon_logo.png" alt="" width="50" height="64"></div><h3>Figma</h3><p>Design, wireframing, prototyping and ideating.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/photoshop_icon.png" alt="" width="50" height="50"></div><h3>Photoshop</h3><p>Photo editing, mockup design, posters, social media design.</p></article>
+-        <article class="skill"><div class="icons"><img src="images/skills/illsutrator_icon.png" alt="" width="50" height="50"></div><h3>Illustrator</h3><p>Design, vector illustration, print design, packaging design.</p></article>
++        <article class="skill"><div class="icons"><img src="images/skills/illustrator-icon.png" alt="" width="50" height="50"></div><h3>Illustrator</h3><p>Design, vector illustration, print design, packaging design.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/indesign_icon.png" alt="" width="50" height="50"></div><h3>InDesign</h3><p>Layouts, event print design, graphic design, long document design.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/aftereffects_icon.png" alt="" width="50" height="50"></div><h3>AfterEffects</h3><p>Motion graphics, video editing, social media content design.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/premiere_icon.png" alt="" width="50" height="50"></div><h3>Premiere</h3><p>Video editing, content editing and design.</p></article>
+@@ -88,11 +88,11 @@
+         <article class="skill"><div class="icons"><img src="images/skills/procreate_icon.png" alt="" width="50" height="50"></div><h3>Procreate</h3><p>Ideation, sketching, illustration, digital painting and prints.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/trello_icon.png" alt="" width="50" height="50"></div><h3>Trello</h3><p>Project tracking, agile scrum, quality assurance bug tracking and project notation.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/canva_icon.png" alt="" width="103" height="36"></div><h3>Canva</h3><p>Pitch deck creation, presentation slides, social media content design.</p></article>
+-        <article class="skill"><div class="icons"><img src="images/skills/figjam_icon%20copy.png" alt="" width="115" height="50"></div><h3>FigJam</h3><p>Collaboration, ideation and brainstorming.</p></article>
++        <article class="skill"><div class="icons"><img src="images/skills/figjam-icon.png" alt="" width="115" height="50"></div><h3>FigJam</h3><p>Collaboration, ideation and brainstorming.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/claudeai_icon.png" alt="" width="138" height="30"></div><h3>Claude AI</h3><p>AI-assisted front-end development, spell-check, brain dump.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/googlesheets_icon.png" alt="" width="69" height="50"></div><h3>Google Sheets</h3><p>Data analysis, content calendars, scheduling, logistics and planning.</p></article>
+         <article class="skill"><div class="icons"><img src="images/skills/googledocs_icon.png" alt="" width="50" height="50"></div><h3>Google Docs</h3><p>Documentation, research, organization, reports.</p></article>
+-        <article class="skill"><div class="icons"><img src="images/skills/html_icon.com.png" alt="" width="50" height="59"><img src="images/skills/css_icon.png" alt="" width="50" height="58"></div><h3>HTML and CSS</h3><p>HTML and CSS knowledge with some JavaScript and Node.js, enough for confident dev handoff.</p></article>
++        <article class="skill"><div class="icons"><img src="images/skills/html-icon.png" alt="" width="50" height="59"><img src="images/skills/css_icon.png" alt="" width="50" height="58"></div><h3>HTML and CSS</h3><p>HTML and CSS knowledge with some JavaScript and Node.js, enough for confident dev handoff.</p></article>
+       </div>
+     </div>
+   </section>
+diff --git a/irl-process.html b/irl-process.html
+index 708a16e..f278eb3 100644
+--- a/irl-process.html
++++ b/irl-process.html
+@@ -66,7 +66,7 @@
+       </section>
+       <section class="cs-sec" id="research">
+         <h2>The process: why friendship apps feel so hollow</h2>
+-        <p>I started with a quick competitor scan of Bumble For Friends, Snapchat and Wizz, looking at their ratings and what reviewers said to see where they felt disingenuous or too shallow. I needed to understand what made these social apps feel so disingenuous and vapid.</p><h3>user survey: understanding my users</h3><p>I wanted to start where my users actually hang out, so I started on Instagram.</p><div class="cs-side"><figure class="cs-fig"><img src="images/assets/irl/IMG_2977.PNG" alt="An Instagram story poll asking students if they would be interested in an app to meet people in person" width="828" height="1792" loading="lazy"><figcaption class="hand">the story poll</figcaption></figure><div class="cs-side-text"><p><strong>Step 1: a story poll.</strong> I posted a casual story on my personal Instagram so I could target the users I was designing for (current university students!). I wanted to validate my concept and see if anyone else felt this. 89% said they’d be interested.</p><p><strong>Step 2: a Google Form</strong> shared through my close friends list, so the responses were anonymous but I could keep the audience to my age group. I got 26 responses.</p></div></div><h3>what the data said</h3><p><strong>Where students meet people:</strong> mostly through classes (80.8%) and friends-of-friends (65.4%). Only 15.4% named campus events, and 26.9% said they don’t really meet people at all.</p><figure class="cs-fig "><img src="images/assets/irl/howstudentsmakefriends.png" alt="Bar chart of how students meet and connect with other students, led by classes and friends of friends" width="745" height="330" loading="lazy"></figure><p><strong>How often they try:</strong> the most common answer was “sometimes, if opportunity comes” (42.3%), so most students are waiting for connection to come to them, not hunting for it.</p><div class="cs-gallery two"><figure class="cs-fig "><img src="images/assets/irl/howoftenmakefriends.png" alt="Pie chart of how often students actively try to make new friends at university" width="752" height="294" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/sociallife.png" alt="Pie chart of how students describe their social life" width="741" height="292" loading="lazy"></figure></div><p><strong>What matters most:</strong> shared interests (80.8%), followed by emotional connection and safety and trust (both 61.5%).</p><figure class="cs-fig "><img src="images/assets/irl/whatmattersmostaboutfriendships.png" alt="Bar chart of what matters most when forming new friendships, led by shared interests" width="746" height="318" loading="lazy"></figure><p><strong>The barriers:</strong> awkwardness talking to people (53.8%), then being too busy and already having established friends (both 42.3%).</p><figure class="cs-fig "><img src="images/assets/irl/mostdifficultaboutmakingfriendsinnuni.png" alt="Bar chart of the most difficult things about making friends at university" width="739" height="322" loading="lazy"></figure><p><strong>Most wanted features:</strong> interest-based matching (69.2%), small group hangouts of 3 to 6 people (61.5%), and messaging before meeting up (50%).</p><figure class="cs-fig "><img src="images/assets/irl/wantedfeatures.png" alt="Bar chart of the features that would make students most likely to use a meetup platform" width="740" height="351" loading="lazy"></figure>
++        <p>I started with a quick competitor scan of Bumble For Friends, Snapchat and Wizz, looking at their ratings and what reviewers said to see where they felt disingenuous or too shallow. I needed to understand what made these social apps feel so disingenuous and vapid.</p><h3>user survey: understanding my users</h3><p>I wanted to start where my users actually hang out, so I started on Instagram.</p><div class="cs-side"><figure class="cs-fig"><img src="images/assets/irl/irl-instagram-poll.png" alt="An Instagram story poll asking students if they would be interested in an app to meet people in person" width="828" height="1792" loading="lazy"><figcaption class="hand">the story poll</figcaption></figure><div class="cs-side-text"><p><strong>Step 1: a story poll.</strong> I posted a casual story on my personal Instagram so I could target the users I was designing for (current university students!). I wanted to validate my concept and see if anyone else felt this. 89% said they’d be interested.</p><p><strong>Step 2: a Google Form</strong> shared through my close friends list, so the responses were anonymous but I could keep the audience to my age group. I got 26 responses.</p></div></div><h3>what the data said</h3><p><strong>Where students meet people:</strong> mostly through classes (80.8%) and friends-of-friends (65.4%). Only 15.4% named campus events, and 26.9% said they don’t really meet people at all.</p><figure class="cs-fig "><img src="images/assets/irl/howstudentsmakefriends.png" alt="Bar chart of how students meet and connect with other students, led by classes and friends of friends" width="745" height="330" loading="lazy"></figure><p><strong>How often they try:</strong> the most common answer was “sometimes, if opportunity comes” (42.3%), so most students are waiting for connection to come to them, not hunting for it.</p><div class="cs-gallery two"><figure class="cs-fig "><img src="images/assets/irl/howoftenmakefriends.png" alt="Pie chart of how often students actively try to make new friends at university" width="752" height="294" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/sociallife.png" alt="Pie chart of how students describe their social life" width="741" height="292" loading="lazy"></figure></div><p><strong>What matters most:</strong> shared interests (80.8%), followed by emotional connection and safety and trust (both 61.5%).</p><figure class="cs-fig "><img src="images/assets/irl/whatmattersmostaboutfriendships.png" alt="Bar chart of what matters most when forming new friendships, led by shared interests" width="746" height="318" loading="lazy"></figure><p><strong>The barriers:</strong> awkwardness talking to people (53.8%), then being too busy and already having established friends (both 42.3%).</p><figure class="cs-fig "><img src="images/assets/irl/mostdifficultaboutmakingfriendsinnuni.png" alt="Bar chart of the most difficult things about making friends at university" width="739" height="322" loading="lazy"></figure><p><strong>Most wanted features:</strong> interest-based matching (69.2%), small group hangouts of 3 to 6 people (61.5%), and messaging before meeting up (50%).</p><figure class="cs-fig "><img src="images/assets/irl/wantedfeatures.png" alt="Bar chart of the features that would make students most likely to use a meetup platform" width="740" height="351" loading="lazy"></figure>
+       </section>
+       <section class="cs-sec" id="problem">
+         <h2>The problem, and why it matters</h2>
+@@ -78,7 +78,7 @@
+       </section>
+       <section class="cs-sec" id="design">
+         <h2>The design process: from pain points to prototype</h2>
+-        <blockquote class="callout"><span class="tape"></span><p>If joining a hangout takes a few taps, and the app tells you the vibe before you show up, students will actually go.</p><span class="hand">my hypothesis</span></blockquote><p>I mapped a 13-step user flow for joining a micro-hangout (including a “Duo Mode,” a feature I made up, where the friends you already know or have made can start meetups with you. They’re your “locked-in friends”),</p><figure class="cs-fig "><img src="images/assets/irl/userflow_irl.png" alt="A 13-step user flow for joining a micro-hangout" width="1560" height="684" loading="lazy"></figure><p>sketched lo-fi wireframes for five screens,</p><figure class="cs-fig "><img src="images/assets/irl/irl_wireframes.PNG" alt="Hand-drawn lo-fi wireframes for five irl screens" width="1969" height="1080" loading="lazy"></figure><p>and sketched further in Illustrator:</p><figure class="cs-fig "><img src="images/assets/irl/mid-fi-illustrator-wireframes.png" alt="Mid-fidelity wireframes drawn in Illustrator" width="1386" height="605" loading="lazy"></figure><p>Before making it a clickable prototype in Figma:</p><figure class="cs-fig small"><img src="images/assets/irl/irl-figma-birdseyeview.png" alt="Bird’s-eye view of the irl Figma file" width="674" height="891" loading="lazy"><figcaption class="hand">the whole figma file</figcaption></figure><h3>the screens, and why</h3><div class="cs-tablewrap"><table class="cs-table"><thead><tr><th scope="col">Screen</th><th scope="col">What it does</th><th scope="col">The design decision</th></tr></thead><tbody><tr><td>Locked-in</td><td>Shows your close friends’ ID cards, with their active statuses and whether they’re in a hangout</td><td>Both people have to accept each other to be “locked in,” which unlocks Duo Mode, and you can remove someone anytime</td></tr><tr><td>Connecting</td><td>Shows other students’ statuses and ID cards, your compatibility with them, and active hangouts</td><td>Compatibility is visible up front, so you know who you’d be meeting before you go</td></tr><tr><td>Home</td><td>A static map of your campus, where you can start a hangout at a pin or join one</td><td>Map-first, because the whole idea is getting people into the same physical place</td></tr><tr><td>Chats</td><td>Group chats for hangouts you’re joining, plus chats with new connections</td><td>Chats from new people have to be accepted or ignored, so you control who can talk to you</td></tr><tr><td>Status and Settings</td><td>Your status card, customization, personal info, privacy settings and school ID verification</td><td>Your status filters which hangouts you see, and ID verification keeps it student-only</td></tr></tbody></table></div><div class="cs-gallery phones"><figure class="cs-fig "><img src="images/assets/irl/locked-in.png" alt="The Locked-in Friends screen" width="349" height="754" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/connecting.png" alt="The Connecting screen" width="325" height="705" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/map.png" alt="The Home map screen" width="325" height="708" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/chats.png" alt="The Chats screen" width="326" height="706" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/statussettings.png" alt="The Status and Settings screen" width="323" height="707" loading="lazy"></figure></div><p>Once it was clickable, I ran a Maze usability test to see if people could get through onboarding and join a hangout without getting lost.</p>
++        <blockquote class="callout"><span class="tape"></span><p>If joining a hangout takes a few taps, and the app tells you the vibe before you show up, students will actually go.</p><span class="hand">my hypothesis</span></blockquote><p>I mapped a 13-step user flow for joining a micro-hangout (including a “Duo Mode,” a feature I made up, where the friends you already know or have made can start meetups with you. They’re your “locked-in friends”),</p><figure class="cs-fig "><img src="images/assets/irl/userflow_irl.png" alt="A 13-step user flow for joining a micro-hangout" width="1560" height="684" loading="lazy"></figure><p>sketched lo-fi wireframes for five screens,</p><figure class="cs-fig "><img src="images/assets/irl/irl-wireframes.png" alt="Hand-drawn lo-fi wireframes for five irl screens" width="1969" height="1080" loading="lazy"></figure><p>and sketched further in Illustrator:</p><figure class="cs-fig "><img src="images/assets/irl/mid-fi-illustrator-wireframes.png" alt="Mid-fidelity wireframes drawn in Illustrator" width="1386" height="605" loading="lazy"></figure><p>Before making it a clickable prototype in Figma:</p><figure class="cs-fig small"><img src="images/assets/irl/irl-figma-birdseyeview.png" alt="Bird’s-eye view of the irl Figma file" width="674" height="891" loading="lazy"><figcaption class="hand">the whole figma file</figcaption></figure><h3>the screens, and why</h3><div class="cs-tablewrap"><table class="cs-table"><thead><tr><th scope="col">Screen</th><th scope="col">What it does</th><th scope="col">The design decision</th></tr></thead><tbody><tr><td>Locked-in</td><td>Shows your close friends’ ID cards, with their active statuses and whether they’re in a hangout</td><td>Both people have to accept each other to be “locked in,” which unlocks Duo Mode, and you can remove someone anytime</td></tr><tr><td>Connecting</td><td>Shows other students’ statuses and ID cards, your compatibility with them, and active hangouts</td><td>Compatibility is visible up front, so you know who you’d be meeting before you go</td></tr><tr><td>Home</td><td>A static map of your campus, where you can start a hangout at a pin or join one</td><td>Map-first, because the whole idea is getting people into the same physical place</td></tr><tr><td>Chats</td><td>Group chats for hangouts you’re joining, plus chats with new connections</td><td>Chats from new people have to be accepted or ignored, so you control who can talk to you</td></tr><tr><td>Status and Settings</td><td>Your status card, customization, personal info, privacy settings and school ID verification</td><td>Your status filters which hangouts you see, and ID verification keeps it student-only</td></tr></tbody></table></div><div class="cs-gallery phones"><figure class="cs-fig "><img src="images/assets/irl/locked-in.png" alt="The Locked-in Friends screen" width="349" height="754" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/connecting.png" alt="The Connecting screen" width="325" height="705" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/map.png" alt="The Home map screen" width="325" height="708" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/chats.png" alt="The Chats screen" width="326" height="706" loading="lazy"></figure><figure class="cs-fig "><img src="images/assets/irl/statussettings.png" alt="The Status and Settings screen" width="323" height="707" loading="lazy"></figure></div><p>Once it was clickable, I ran a Maze usability test to see if people could get through onboarding and join a hangout without getting lost.</p>
+       </section>
+       <section class="cs-sec" id="testing">
+         <h2>Testing and feedback: what worked, and what didn’t (the honest part)</h2>
+diff --git a/lightbox.js b/lightbox.js
+index 865bd80..5835a0a 100644
+--- a/lightbox.js
++++ b/lightbox.js
+@@ -1,8 +1,6 @@
+ /* Image lightbox: click a content image to see it larger, then swap to the full-resolution original */
+ (function () {
+   var FULL = {
+-"images/Portfolio hero openframe.webp": "images/Portfolio hero openframe.png",
+-"images/Sequin starz tile.webp": "images/Sequin starz tile.png",
+ "images/about-me-collage.webp": "images/about-me-collage.png",
+ "images/assets/ad-banners/BHC_160x600@300x-100.webp": "images/assets/ad-banners/BHC_160x600@300x-100.jpg",
+ "images/assets/ad-banners/BHC_300x250@300x-100.webp": "images/assets/ad-banners/BHC_300x250@300x-100.jpg",
+@@ -29,9 +27,9 @@
+ "images/assets/decals/my-eyes-digital-painting.webp": "images/assets/decals/my-eyes-digital-painting.jpg",
+ "images/assets/decals/sequin_stars_01.webp": "images/assets/decals/sequin_stars_01.png",
+ "images/assets/decals/work_bag.webp": "images/assets/decals/work_bag.png",
+-"images/assets/murals/IMG_5987.webp": "images/assets/murals/IMG_5987.JPG",
+-"images/assets/murals/IMG_5991.webp": "images/assets/murals/IMG_5991.JPG",
+-"images/assets/murals/mural01_final sketch .webp": "images/assets/murals/mural01_final sketch .png",
++"images/assets/murals/mural-line-work.webp": "images/assets/murals/mural-line-work.jpg",
++"images/assets/murals/mural-colour.webp": "images/assets/murals/mural-colour.jpg",
++"images/assets/murals/mural01-sketch.webp": "images/assets/murals/mural01-sketch.png",
+ "images/assets/murals/mural01_final.webp": "images/assets/murals/mural01_final.png",
+ "images/assets/murals/mural02_final.webp": "images/assets/murals/mural02_final.png",
+ "images/assets/murals/mural02_finalsketch.webp": "images/assets/murals/mural02_finalsketch.png",
+diff --git a/style.css b/style.css
+index 8af942c..0d310f6 100644
+--- a/style.css
++++ b/style.css
+@@ -123,7 +123,7 @@ section{padding:clamp(3.5rem,9vw,7rem) 0}
+ 
+ /* footer (copied from Figma: footer - og) */
+ footer{background:transparent}
+-.foot-top{height:179px;background:url("images/Sequin starz tile.webp") center bottom/auto 100% repeat-x,linear-gradient(to top,var(--pink) 60.8%,transparent 60.8%)}
++.foot-top{height:179px;background:url("images/sequin-stars-tile.webp") center bottom/auto 100% repeat-x,linear-gradient(to top,var(--pink) 60.8%,transparent 60.8%)}
+ .foot-bottom{background:var(--pink);text-align:center;padding:0 1rem 26px}
+ .foot-note{font:400 28px/1 var(--hand);color:var(--ink);margin:-18px auto 24px;max-width:none;position:relative;z-index:2}
+ .contact-bar{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 35px;background:var(--tint);border:2px solid var(--ink);border-radius:2px;padding:7px 26px 7px 39px;min-height:42px}
+diff --git a/visual.html b/visual.html
+index 63ee5b7..1c6331e 100644
+--- a/visual.html
++++ b/visual.html
+@@ -150,9 +150,9 @@
+     <div class="modal-sec">
+       <h3>from sketch to final</h3>
+       <p>Each sketch went in with a written rationale. My second submission was intentionally more streamlined than my first, so it could be scaled, refined and fitted into different spaces more easily.</p>
+-      <div class="cs-gallery two"><figure class="cs-fig "><img src="images/assets/murals/mural01_final%20sketch%20.webp" alt="Sketch of mural 1: hands holding a globe inside a patterned maze of lines" width="940" height="480" loading="lazy"><figcaption class="hand">mural 1 sketch</figcaption></figure><figure class="cs-fig "><img src="images/assets/murals/mural02_finalsketch.webp" alt="Sketch of mural 2: silhouettes at work inside a maze of lines" width="940" height="480" loading="lazy"><figcaption class="hand">mural 2 sketch</figcaption></figure></div>
++      <div class="cs-gallery two"><figure class="cs-fig "><img src="images/assets/murals/mural01-sketch.webp" alt="Sketch of mural 1: hands holding a globe inside a patterned maze of lines" width="940" height="480" loading="lazy"><figcaption class="hand">mural 1 sketch</figcaption></figure><figure class="cs-fig "><img src="images/assets/murals/mural02_finalsketch.webp" alt="Sketch of mural 2: silhouettes at work inside a maze of lines" width="940" height="480" loading="lazy"><figcaption class="hand">mural 2 sketch</figcaption></figure></div>
+       <h3>building the artwork</h3>
+-      <div class="cs-gallery three"><figure class="cs-fig "><img src="images/assets/murals/IMG_5990.JPG" alt="Early shapes and outlines for the mural layout" width="940" height="480" loading="lazy"><figcaption class="hand">early shapes</figcaption></figure><figure class="cs-fig "><img src="images/assets/murals/IMG_5987.webp" alt="The line work for the mural in a single dark colour" width="940" height="480" loading="lazy"><figcaption class="hand">line work</figcaption></figure><figure class="cs-fig "><img src="images/assets/murals/IMG_5991.webp" alt="The line work with full colour added" width="940" height="480" loading="lazy"><figcaption class="hand">adding colour</figcaption></figure></div>
++      <div class="cs-gallery three"><figure class="cs-fig "><img src="images/assets/murals/mural-early-shapes.jpg" alt="Early shapes and outlines for the mural layout" width="940" height="480" loading="lazy"><figcaption class="hand">early shapes</figcaption></figure><figure class="cs-fig "><img src="images/assets/murals/mural-line-work.webp" alt="The line work for the mural in a single dark colour" width="940" height="480" loading="lazy"><figcaption class="hand">line work</figcaption></figure><figure class="cs-fig "><img src="images/assets/murals/mural-colour.webp" alt="The line work with full colour added" width="940" height="480" loading="lazy"><figcaption class="hand">adding colour</figcaption></figure></div>
+     </div>
+ 
+     <div class="modal-sec">

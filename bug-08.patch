@@ -1,0 +1,244 @@
+diff --git a/404.html b/404.html
+index eff79e0..5e26a6c 100644
+--- a/404.html
++++ b/404.html
+@@ -14,6 +14,7 @@
+ <meta name="robots" content="noindex">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -22,7 +23,7 @@
+   </div>
+ </header>
+ 
+-<main class="nf-main">
++<main id="main" tabindex="-1" class="nf-main">
+   <img class="nf-star" src="/images/assets/decals/sequin_stars_01.webp" alt="" aria-hidden="true">
+   <span class="hand nf-code" aria-hidden="true">404</span>
+   <h1>oops! this page wandered off.</h1>
+diff --git a/about.html b/about.html
+index cf3deb7..86940e5 100644
+--- a/about.html
++++ b/about.html
+@@ -28,6 +28,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -36,7 +37,7 @@
+   </div>
+ </header>
+ 
+-<main class="about-main">
++<main id="main" tabindex="-1" class="about-main">
+   <div class="ab-stage">
+     <img class="deco-star" src="images/assets/decals/sequin_stars_01.webp" alt="" aria-hidden="true" style="--l:921;--t:658;--ow:547.58;--oh:553.2;--r:-53.49deg">
+     <img class="deco-star" src="images/assets/decals/sequin_stars_01.webp" alt="" aria-hidden="true" style="--l:985.24;--t:1012.68;--ow:554.96;--oh:550.53;--r:38.35deg">
+diff --git a/case-study-template.html b/case-study-template.html
+index 8ea7359..b18d229 100644
+--- a/case-study-template.html
++++ b/case-study-template.html
+@@ -9,6 +9,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -17,7 +18,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <article class="cs">
+     <div class="cs-hero wrap">
+       <a class="cs-back" href="ux.html">← all ux projects</a>
+diff --git a/connect.html b/connect.html
+index 151627a..1595243 100644
+--- a/connect.html
++++ b/connect.html
+@@ -28,6 +28,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -36,7 +37,7 @@
+   </div>
+ </header>
+ 
+-<main class="connect">
++<main id="main" tabindex="-1" class="connect">
+   <h1 class="sec-title">⋆˚౨ৎ ⋆.˚ let’s connect! ⋆˚౨ৎ ⋆.˚ </h1>
+   <div class="notebook">
+     <div class="nb-bookw" aria-hidden="true"><img class="nb-bl" src="images/Portfolio%20hero%20openframe.webp" alt=""><img class="nb-br" src="images/Portfolio%20hero%20openframe.webp" alt=""></div>
+diff --git a/index.html b/index.html
+index ee320d0..0ace136 100644
+--- a/index.html
++++ b/index.html
+@@ -31,6 +31,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+   
+ <header>
+   <div class="wrap">
+@@ -39,7 +40,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <section class="home-hero">
+     <div class="hero-sparkles" aria-hidden="true"><i style="--x:150;--y:170;--s:20;--d:0s"></i><i style="--x:95;--y:330;--s:16;--d:1.1s"></i><i style="--x:330;--y:470;--s:18;--d:2.2s"></i><i style="--x:1290;--y:190;--s:22;--d:0.6s"></i><i style="--x:1360;--y:360;--s:16;--d:1.7s"></i><i style="--x:1180;--y:520;--s:18;--d:2.6s"></i><i style="--x:990;--y:150;--s:16;--d:0.3s"></i><i style="--x:560;--y:110;--s:14;--d:1.9s"></i><i style="--x:80;--y:610;--s:22;--d:0.9s"></i><i style="--x:260;--y:640;--s:16;--d:2.4s"></i><i style="--x:430;--y:600;--s:18;--d:0.2s"></i><i style="--x:640;--y:650;--s:20;--d:1.5s"></i><i style="--x:850;--y:610;--s:16;--d:2.9s"></i><i style="--x:1010;--y:655;--s:22;--d:0.7s"></i><i style="--x:1190;--y:620;--s:18;--d:2.0s"></i><i style="--x:1360;--y:650;--s:20;--d:1.2s"></i></div>
+     <div class="wrap hero">
+diff --git a/irl-process.html b/irl-process.html
+index beb6999..708a16e 100644
+--- a/irl-process.html
++++ b/irl-process.html
+@@ -25,6 +25,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -33,7 +34,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <article class="cs cs-irl">
+     <div class="cs-hero wrap">
+       <a class="cs-back" href="irl.html">← back to the irl case study</a>
+diff --git a/irl.html b/irl.html
+index 0b295e4..f5c3ebb 100644
+--- a/irl.html
++++ b/irl.html
+@@ -25,6 +25,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -33,7 +34,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <div class="cs-progress" aria-hidden="true"><span></span></div>
+   <article class="cs cs-irl">
+     <div class="cs-hero wrap">
+diff --git a/roots-process.html b/roots-process.html
+index 5a2e179..2bf0361 100644
+--- a/roots-process.html
++++ b/roots-process.html
+@@ -25,6 +25,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -33,7 +34,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <article class="cs">
+     <div class="cs-hero wrap">
+       <a class="cs-back" href="roots.html">← back to the Roots case study</a>
+diff --git a/roots.html b/roots.html
+index 8c8509a..7dce303 100644
+--- a/roots.html
++++ b/roots.html
+@@ -25,6 +25,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -33,7 +34,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <div class="cs-progress" aria-hidden="true"><span></span></div>
+   <article class="cs">
+     <div class="cs-hero wrap">
+diff --git a/style.css b/style.css
+index 9bcdb72..8af942c 100644
+--- a/style.css
++++ b/style.css
+@@ -1056,3 +1056,8 @@ dialog.lb.lb-zoom .lb-img{max-width:none;max-height:none;cursor:zoom-out;animati
+ .scrib{color:var(--ink);font-weight:500;background:linear-gradient(transparent 48%,var(--pink) 48%) no-repeat 0 0/100% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .15em;margin:0 -.15em}
+ .ab-js .scrib{background-size:0% 100%;transition:background-size .8s ease-out var(--sd,0s)}
+ .ab-js .scrib.on{background-size:100% 100%}
++
++/* skip link: hidden until focused with the keyboard */
++.skip-link{position:absolute;left:12px;top:-100px;z-index:100;padding:.6rem 1rem;background:var(--ink);color:var(--paper);font-weight:700;text-decoration:none;border-radius:2px}
++.skip-link:focus{top:12px;outline:3px solid var(--accent);outline-offset:2px}
++main:focus{outline:none}
+diff --git a/ux.html b/ux.html
+index 232d02f..dfcef6b 100644
+--- a/ux.html
++++ b/ux.html
+@@ -28,6 +28,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -36,7 +37,7 @@
+   </div>
+ </header>
+ 
+-<main>
++<main id="main" tabindex="-1">
+   <section class="page-head">
+     <div class="wrap">
+       <h1 class="sec-title">⋆⭒˚.⋆ user experience design ⋆⭒˚.⋆ </h1>
+diff --git a/visual.html b/visual.html
+index e418ba3..63ee5b7 100644
+--- a/visual.html
++++ b/visual.html
+@@ -28,6 +28,7 @@
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
++<a class="skip-link" href="#main">Skip to content</a>
+ 
+ <header>
+   <div class="wrap">
+@@ -36,7 +37,7 @@
+   </div>
+ </header>
+ 
+-<main class="visual-main">
++<main id="main" tabindex="-1" class="visual-main">
+   <img class="vstar" src="images/assets/decals/sequin_stars_01.webp" alt="" aria-hidden="true" style="--l:1133;--t:532.0;--ow:321;--oh:300;--iw:321;--r:0deg">
+   <img class="vstar" src="images/assets/decals/sequin_stars_01.webp" alt="" aria-hidden="true" style="--l:1025.57;--t:677.18;--ow:310.06;--oh:330.22;--iw:320.785;--r:91.83deg">
+   <img class="vstar" src="images/assets/decals/sequin_stars_01.webp" alt="" aria-hidden="true" style="--l:0;--t:97.0;--ow:324.73;--oh:304.16;--iw:320.84;--r:179.25deg">

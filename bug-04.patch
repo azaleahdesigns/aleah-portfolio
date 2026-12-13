@@ -1,0 +1,24 @@
+diff --git a/sitemap.xml b/sitemap.xml
+index 9047347..179698d 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -1,10 +1,12 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+-  <url><loc>https://aleahbw.ca/</loc><lastmod>2026-11-30</lastmod></url>
+-  <url><loc>https://aleahbw.ca/about.html</loc><lastmod>2026-11-30</lastmod></url>
+-  <url><loc>https://aleahbw.ca/ux.html</loc><lastmod>2026-11-30</lastmod></url>
+-  <url><loc>https://aleahbw.ca/visual.html</loc><lastmod>2026-11-30</lastmod></url>
+-  <url><loc>https://aleahbw.ca/connect.html</loc><lastmod>2026-11-30</lastmod></url>
+-  <url><loc>https://aleahbw.ca/irl.html</loc><lastmod>2026-11-30</lastmod></url>
+-  <url><loc>https://aleahbw.ca/roots.html</loc><lastmod>2026-11-30</lastmod></url>
++  <url><loc>https://aleahbw.ca/</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/about.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/ux.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/visual.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/connect.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/irl.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/irl-process.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/roots.html</loc><lastmod>2026-12-12</lastmod></url>
++  <url><loc>https://aleahbw.ca/roots-process.html</loc><lastmod>2026-12-12</lastmod></url>
+ </urlset>
